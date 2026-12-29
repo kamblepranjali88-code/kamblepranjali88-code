@@ -72,12 +72,15 @@ JSP, Servlets, JDBC, MySQL.
 
 ---
 
-### 🔥 GitHub Streak
+### 🔥 Consistency in Code
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kamblepranjali88-code&theme=tokyonight" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=kamblepranjali88-code&theme=tokyonight" alt="GitHub Contribution Streak" />
 </p>
 
+<p align="center">
+  *Small commits, consistent efforts, continuous growth. 🌱*
+</p>
 ---
 
 ### 🌐 Connect With Me
