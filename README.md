@@ -77,7 +77,7 @@ JSP, Servlets, JDBC, MySQL.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kamblepranjali88-code&background=0D1117&ring=7BCBA5&fire=F0B67F&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7BCBA5&sideLabels=9DA7B3&dates=8B949E&hide_border=true" width="70%" alt="My GitHub Streak" />
 </p>
----
+
 
 ### 🌐 Connect With Me
 
